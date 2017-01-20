@@ -4,6 +4,7 @@ Tämä on harjoitustyön etusivu
 
 
 # XXXX-palvelun vaatimusmäärittely
+![](https://www.tutorialspoint.com/computer_fundamentals/images/intranet.jpg)
 
 
 
