@@ -13,4 +13,4 @@ Tämä on harjoitustyön etusivu
 
 * Github: TeemuKoistinen
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+* [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
