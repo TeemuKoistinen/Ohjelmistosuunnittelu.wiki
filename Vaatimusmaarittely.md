@@ -19,7 +19,7 @@
 
 ## Johdatus
 
-Eräs pienehkö toisen asteen oppilaitos on ottamassa Microsoftin Office 365 -pilvipalveluja käyttöön oppilaitoksen työkaluiksi. 
+Eräs pienehkö toisen asteen oppilaitos on ottamassa Microsoftin Office 365 -pilvipalveluja käyttöön oppilaitoksen työkaluiksi. Tarkoituksena on löytää oikeat pilvipalvelun tarjoamat työkalut ja ominaisuudet ratkaisemaan oppilaitoksessa tällä hetkellä käytössä olevien järjestelmien puutteet ja päälekkäisyydet.
 
 
 ### Palvelukuvaus
