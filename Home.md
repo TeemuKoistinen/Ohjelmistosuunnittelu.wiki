@@ -1,9 +1,8 @@
 TTOS0100 Kurssin harjoitustyö HT0
 
-Tämä on harjoitustyön etusivu
 
 
-# XXXX-palvelun vaatimusmäärittely
+# Microsoft O365 -palvelu oppilaitoksen työkaluna
 ![](https://www.tutorialspoint.com/computer_fundamentals/images/intranet.jpg)
 
 
