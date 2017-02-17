@@ -49,7 +49,7 @@ Oppilaitoksen käytössä on vuosien varrella ollut useita eri sovelluksia esime
 
 Sidosryhmä | Muuta
 ---|---
-Käyttäjä1 | [[Asiakasprofiili-1]]
+Pekka Päällikkö | [[Asiakasprofiili-1]]
 Käyttäjä2 | [[Asiakasprofiili-2]]
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
