@@ -50,7 +50,7 @@ Oppilaitoksen käytössä on vuosien varrella ollut useita eri sovelluksia esime
 Sidosryhmä | Muuta
 ---|---
 Pekka Päällikkö | [[Asiakasprofiili-1]]
-Käyttäjä2 | [[Asiakasprofiili-2]]
+Outi Opettaja | [[Asiakasprofiili-2]]
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
 dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
