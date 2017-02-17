@@ -53,6 +53,7 @@ Pekka Päällikkö | [[Asiakasprofiili-1]]
 Outi Opettaja | [[Asiakasprofiili-2]]
 Olavi Opinto-ohjaaja | [[Asiakasprofiili-3]]
 Niina Nuoriso-opiskelija | [[Asiakasprofiili-4]]
+Arto Aikuisopiskelija | [[Asiakasprofiili-5]]
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
