@@ -1,8 +1,8 @@
 # Pekka Päällikkö
 
-Keksi näitä lisää!
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+
+![](https://openclipart.org/image/2400px/svg_to_png/6072/shokunin-businessman.png)
 
   * Pekka on 56 vuotias insinööri 
   * Hän valmistui vuonna 1989. On toiminut työn tilaavan oppilaitoksen palveluksessa vuodesta 2000 alkaen. Työskentelee nykyisin sähkö- ja IT-osaston koulutuspäällikkönä. Who harrastaa monipuolisesti liikuntaa.
