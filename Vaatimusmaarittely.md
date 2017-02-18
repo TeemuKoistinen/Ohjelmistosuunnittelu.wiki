@@ -25,6 +25,7 @@ Eräs pienehkö toisen asteen oppilaitos on ottamassa Microsoftin Office 365 -pi
 ### Palvelukuvaus
 
 Oppilaitos haluaa saada mahdollisimman suuren hyödyn ydintoiminnalleen käyttöönotetusta pilvipalvelusta. 
+Tulevaisuudessa oppiminen tulee tapahtumaan yhä suuremmissa osin muualla kuin oppilaitoksen tiloissa.
 
 ### Vaatimusmäärittelytyön tilaaja
 
