@@ -1,4 +1,4 @@
-# Profiili X
+# Pekka Päällikkö
 
 Keksi näitä lisää!
 
