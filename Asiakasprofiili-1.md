@@ -16,4 +16,4 @@ Tilaajan edustaja
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Pitkä kokemus ja henkilökohtainen kiinnostus IT-ympäristöistä. Käyttää laaja-alaisesti tietoteknisia laitteita ja palveluja työssään ja vapaa-ajallaan. 
